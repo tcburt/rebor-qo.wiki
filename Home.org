@@ -1,0 +1,5 @@
+The rebor-qo project is a collection of quantum optics calculations that are (currently) specific to a corner of photonics research.  
+
+
+
+The Latin word rebor means "I will think, suppose, imagine, deem" ( from the verb reor, Handy Dictionary of the Latin and English Languages, David McKay Company, 1948).  
